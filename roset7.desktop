@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Roset7
+Comment=Windows uygulamalarını Wine, Box86 ve Box64 ile çalıştırma yardımcısı
+Exec=/usr/local/bin/roset7
+Icon=application-x-ms-dos-executable
+Terminal=false
+Categories=Utility;System;
